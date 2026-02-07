@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Large outputs (recommended)
+data/
+results/
+figures/
+
+# Models
+models/*.pth
+
+# Jupyter
+.ipynb_checkpoints/
